@@ -14,7 +14,7 @@ const PROJECTS = [
     title: "SOLace",
     blurb:
       "A free practice platform for Virginia Standards of Learning tests, built for K–12 students. Tracks anonymous data for ongoing research at George Mason University. Featured on ABC7 and the Fairfax County Times.",
-    stat: "9,500+",
+    stat: "10,000+",
     statLabel: "practices completed",
     tags: ["JavaScript", "PostgreSQL"],
     featured: true,
